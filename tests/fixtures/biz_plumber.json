@@ -1,0 +1,11 @@
+{
+  "name": "Reyes Plumbing Co",
+  "category": "plumber",
+  "phone": "(628) 555-0177",
+  "address": "88 Dock Rd, Oakland, CA 94607",
+  "services": [
+    {"name": "Drain Cleaning", "blurb": ""},
+    {"name": "Water Heater Install", "blurb": ""}
+  ],
+  "brand_color": "#0e7490"
+}

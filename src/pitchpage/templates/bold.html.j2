@@ -38,11 +38,11 @@ blockquote footer { color: #9ca3af; font-size: .9rem; margin-top: .5rem; }
 iframe { width: 100%; height: 22rem; border: 0; filter: grayscale(.2); }
 .site-footer { text-align: center; padding: 2.5rem 1.5rem; color: #6b7280; font-size: .9rem; }
 .site-footer a { color: #9ca3af; }
-#pp-banner { position: fixed; bottom: 0; left: 0; right: 0; background: var(--brand); color: #fff;
+{% if banner %}#pp-banner { position: fixed; bottom: 0; left: 0; right: 0; background: var(--brand); color: #fff;
   padding: .8rem 1rem; display: flex; gap: 1rem; justify-content: center; align-items: center; font-size: .9rem; font-weight: 600; }
 #pp-banner a { color: #fff; }
 #pp-banner button { background: rgba(0,0,0,.25); border: 0; color: #fff; cursor: pointer; padding: .2rem .6rem; }
-</style>
+{% endif %}</style>
 </head>
 <body>
 <header class="hero">

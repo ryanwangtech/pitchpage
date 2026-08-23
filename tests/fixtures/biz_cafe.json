@@ -1,0 +1,30 @@
+{
+  "_instructions": ["Fixture cafe used by golden and copywriter tests."],
+  "name": "Sunrise Cafe",
+  "category": "cafe",
+  "phone": "(415) 555-0142",
+  "address": "123 Main St, San Rafael, CA 94901",
+  "website": "https://sunrisecafe.example",
+  "hours": [
+    "Monday: 7:00 AM - 3:00 PM",
+    "Tuesday: 7:00 AM - 3:00 PM",
+    "Wednesday: 7:00 AM - 3:00 PM",
+    "Thursday: 7:00 AM - 3:00 PM",
+    "Friday: 7:00 AM - 3:00 PM",
+    "Saturday: 8:00 AM - 2:00 PM",
+    "Sunday: Closed"
+  ],
+  "services": [
+    {"name": "Espresso Bar", "blurb": ""},
+    {"name": "Weekend Brunch", "blurb": "House favorite: lemon ricotta pancakes."},
+    {"name": "Catering", "blurb": ""}
+  ],
+  "testimonials": [
+    {"quote": "Best latte in Marin, hands down.", "author": "Maya R.", "rating": 5},
+    {"quote": "Cozy spot, friendly staff.", "author": "Devon", "rating": 4}
+  ],
+  "photos": ["photos/hero.jpg"],
+  "brand_color": "#c2703d",
+  "rating": 4.7,
+  "review_count": 212
+}

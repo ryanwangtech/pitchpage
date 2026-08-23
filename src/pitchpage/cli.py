@@ -1,6 +1,7 @@
 """pitchpage CLI: init, fetch, build, serve."""
 
 import argparse
+import contextlib
 import json
 import os
 import sys
@@ -84,10 +85,8 @@ def _cmd_build(args) -> int:
 def _cmd_serve(args) -> int:
     if not Path(args.dir).is_dir():
         return _err(f"{args.dir} is not a directory (run 'pitchpage build' first?)")
-    try:
+    with contextlib.suppress(KeyboardInterrupt):
         serve(args.dir, args.port)
-    except KeyboardInterrupt:
-        pass
     return 0
 
 

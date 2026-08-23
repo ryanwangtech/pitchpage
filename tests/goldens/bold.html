@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunrise Cafe — Fresh, local, and made with care. Come hungry.</title>
+<meta name="description" content="Fresh, local, and made with care. Come hungry. Sunrise Cafe, 123 Main St, San Rafael, CA 94901.">
+<meta property="og:title" content="Sunrise Cafe">
+<meta property="og:description" content="Fresh, local, and made with care. Come hungry.">
+<meta property="og:type" content="website">
+<style>
+:root { --brand: #c2703d; }
+* { box-sizing: border-box; margin: 0; }
+body { font-family: Avenir, Montserrat, system-ui, sans-serif; background: #0b0e14; color: #e5e7eb; line-height: 1.6; }
+.hero { min-height: 75vh; display: flex; flex-direction: column; justify-content: center;
+  padding: 4rem clamp(1.5rem, 8vw, 6rem); color: #fff;
+  background: linear-gradient(rgba(5,8,15,.72), rgba(5,8,15,.72)), url("assets/hero.jpg") center/cover; }
+.hero h1 { font-size: clamp(2.6rem, 9vw, 5rem); line-height: 1.05; text-transform: uppercase; letter-spacing: -.02em; }
+.hero p { margin-top: 1rem; font-size: clamp(1.1rem, 2.5vw, 1.5rem); max-width: 34rem; color: #d1d5db; }
+.cta { margin-top: 2.5rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+.cta a { padding: 1rem 2rem; text-decoration: none; font-weight: 800; text-transform: uppercase; font-size: .9rem; letter-spacing: .06em; }
+.cta a.primary { background: var(--brand); color: #fff; }
+.cta a.ghost { color: #fff; border: 2px solid #fff; }
+section { padding: 4rem clamp(1.5rem, 8vw, 6rem); }
+section.tint { background: color-mix(in srgb, var(--brand) 14%, #0b0e14); }
+h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); text-transform: uppercase; margin-bottom: 1.5rem; }
+h2 span { color: var(--brand); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.5rem; }
+.card { background: #131826; padding: 1.75rem; border-top: 4px solid var(--brand); }
+.card h3 { font-size: 1.2rem; margin-bottom: .5rem; }
+table { border-collapse: collapse; width: 100%; max-width: 30rem; font-size: 1.05rem; }
+td { padding: .55rem .6rem; border-bottom: 1px solid #1f2937; }
+td:first-child { font-weight: 800; color: var(--brand); text-transform: uppercase; font-size: .85rem; letter-spacing: .05em; }
+blockquote { background: #131826; padding: 1.5rem; margin-bottom: 1.25rem; font-size: 1.1rem; }
+blockquote footer { color: #9ca3af; font-size: .9rem; margin-top: .5rem; }
+.stars { color: var(--brand); letter-spacing: .15em; margin-bottom: .5rem; }
+iframe { width: 100%; height: 22rem; border: 0; filter: grayscale(.2); }
+.site-footer { text-align: center; padding: 2.5rem 1.5rem; color: #6b7280; font-size: .9rem; }
+.site-footer a { color: #9ca3af; }
+#pp-banner { position: fixed; bottom: 0; left: 0; right: 0; background: var(--brand); color: #fff;
+  padding: .8rem 1rem; display: flex; gap: 1rem; justify-content: center; align-items: center; font-size: .9rem; font-weight: 600; }
+#pp-banner a { color: #fff; }
+#pp-banner button { background: rgba(0,0,0,.25); border: 0; color: #fff; cursor: pointer; padding: .2rem .6rem; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <h1>Sunrise Cafe — worth the trip</h1>
+  <p>Fresh, local, and made with care. Come hungry.</p>
+  <div class="cta">
+    <a class="primary" href="tel:(415) 555-0142">Call (415) 555-0142</a>
+    <a class="ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sunrise+Cafe+123+Main+St%2C+San+Rafael%2C+CA+94901">Directions</a>
+  </div>
+</header>
+<main>
+<section id="services" class="tint">
+  <h2>What we <span>do</span></h2>
+  <div class="grid">
+    <div class="card"><h3>Espresso Bar</h3><p>Our Espresso Bar keeps regulars coming back — try it once and you&#39;ll see why.</p></div>
+    <div class="card"><h3>Weekend Brunch</h3><p>House favorite: lemon ricotta pancakes.</p></div>
+    <div class="card"><h3>Catering</h3><p>Ask about our Catering — a neighborhood favorite.</p></div>
+  </div>
+</section>
+<section id="hours">
+  <h2>Open <span>hours</span></h2>
+  <table>
+    <tr><td>Monday</td><td>7:00 AM - 3:00 PM</td></tr>
+    <tr><td>Tuesday</td><td>7:00 AM - 3:00 PM</td></tr>
+    <tr><td>Wednesday</td><td>7:00 AM - 3:00 PM</td></tr>
+    <tr><td>Thursday</td><td>7:00 AM - 3:00 PM</td></tr>
+    <tr><td>Friday</td><td>7:00 AM - 3:00 PM</td></tr>
+    <tr><td>Saturday</td><td>8:00 AM - 2:00 PM</td></tr>
+    <tr><td>Sunday</td><td>Closed</td></tr>
+  </table>
+</section>
+<section id="testimonials" class="tint">
+  <h2>Word on the <span>street</span></h2>
+  <blockquote>
+    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+    <p>&ldquo;Best latte in Marin, hands down.&rdquo;</p>
+    <footer>&mdash; Maya R.</footer>
+  </blockquote>
+  <blockquote>
+    <div class="stars">&#9733;&#9733;&#9733;&#9733;</div>
+    <p>&ldquo;Cozy spot, friendly staff.&rdquo;</p>
+    <footer>&mdash; Devon</footer>
+  </blockquote>
+</section>
+<section id="map">
+  <h2>Find <span>us</span></h2>
+  <p>123 Main St, San Rafael, CA 94901</p>
+  <iframe src="https://www.google.com/maps?q=Sunrise+Cafe+123+Main+St%2C+San+Rafael%2C+CA+94901&amp;output=embed" title="Map to Sunrise Cafe" loading="lazy"></iframe>
+</section>
+</main>
+<footer class="site-footer">
+  <p>Sunrise Cafe &middot; (415) 555-0142 &middot; <a href="https://sunrisecafe.example">https://sunrisecafe.example</a></p>
+  <p>Rated 4.7&#9733; from 212 reviews on Google</p>
+  </footer>
+<div id="pp-banner">
+  <span>Demo built for Sunrise Cafe by Ryan Wang — want it live? ryanwangtech@gmail.com · Feedback: https://forms.example/pitchpage-feedback</span>
+  <button onclick="ppDismiss()" aria-label="Dismiss">&times;</button>
+</div>
+<script>
+function ppDismiss(){document.getElementById('pp-banner').remove();localStorage.setItem('pitchpage-banner','dismissed');}
+if(localStorage.getItem('pitchpage-banner')==='dismissed'){document.getElementById('pp-banner').remove();}
+</script>
+</body>
+</html>

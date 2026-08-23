@@ -1,0 +1,54 @@
+{
+  "displayName": { "text": "Sunrise Cafe", "languageCode": "en" },
+  "formattedAddress": "123 Main St, San Rafael, CA 94901, USA",
+  "nationalPhoneNumber": "(415) 555-0142",
+  "websiteUri": "https://sunrisecafe.example",
+  "primaryType": "cafe",
+  "types": ["cafe", "coffee_shop", "food", "point_of_interest"],
+  "rating": 4.7,
+  "userRatingCount": 212,
+  "regularOpeningHours": {
+    "openNow": true,
+    "weekdayDescriptions": [
+      "Monday: 7:00 AM – 3:00 PM",
+      "Tuesday: 7:00 AM – 3:00 PM",
+      "Wednesday: 7:00 AM – 3:00 PM",
+      "Thursday: 7:00 AM – 3:00 PM",
+      "Friday: 7:00 AM – 3:00 PM",
+      "Saturday: 8:00 AM – 2:00 PM",
+      "Sunday: Closed"
+    ]
+  },
+  "reviews": [
+    {
+      "rating": 5,
+      "text": { "text": "Best latte in Marin, hands down. The baristas remember your order and the pastries are baked in-house every morning. I have been coming here every week for two years and it never disappoints. If you are anywhere near downtown San Rafael this is the place to stop for coffee, and honestly the avocado toast alone is worth the detour off the 101.", "languageCode": "en" },
+      "authorAttribution": { "displayName": "Maya R." },
+      "relativePublishTimeDescription": "2 months ago"
+    },
+    {
+      "rating": 2,
+      "text": { "text": "Waited twenty minutes for a bagel.", "languageCode": "en" },
+      "authorAttribution": { "displayName": "Grumpy G." },
+      "relativePublishTimeDescription": "3 weeks ago"
+    },
+    {
+      "rating": 4,
+      "text": { "text": "Cozy spot, friendly staff.", "languageCode": "en" },
+      "authorAttribution": { "displayName": "Devon" },
+      "relativePublishTimeDescription": "a month ago"
+    },
+    {
+      "rating": 5,
+      "text": { "text": "Great oat milk cappuccino.", "languageCode": "en" },
+      "authorAttribution": { "displayName": "Priya" },
+      "relativePublishTimeDescription": "5 months ago"
+    },
+    {
+      "rating": 5,
+      "text": { "text": "Lovely patio in the back.", "languageCode": "en" },
+      "authorAttribution": { "displayName": "Sam T." },
+      "relativePublishTimeDescription": "6 months ago"
+    }
+  ]
+}
