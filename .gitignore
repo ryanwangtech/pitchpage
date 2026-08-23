@@ -5,6 +5,7 @@ dist/
 out/
 demo/out-clean/
 demo/out-bold/
+demo/pitchpage.toml
 .pytest_cache/
 .ruff_cache/
 uv.lock

@@ -1,0 +1,6 @@
+# Copy to pitchpage.toml and edit. This drives the outreach banner on every
+# built demo site: "Demo built for {business} by {name} — want it live? ..."
+[author]
+name = "Ryan Wang"
+email = "ryanwangtech@gmail.com"
+feedback_url = "https://forms.example/pitchpage-feedback"
