@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+out/
+demo/out-clean/
+demo/out-bold/
+.pytest_cache/
+.ruff_cache/
+uv.lock
