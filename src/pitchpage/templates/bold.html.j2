@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ biz.name }} — {{ copy.tagline }}</title>
+<meta name="description" content="{{ copy.tagline }} {{ biz.name }}{% if biz.address %}, {{ biz.address }}{% endif %}.">
+<meta property="og:title" content="{{ biz.name }}">
+<meta property="og:description" content="{{ copy.tagline }}">
+<meta property="og:type" content="website">
+{% if og_image %}<meta property="og:image" content="{{ og_image }}">
+{% endif %}<style>
+:root { --brand: {{ biz.brand_color }}; }
+* { box-sizing: border-box; margin: 0; }
+body { font-family: Avenir, Montserrat, system-ui, sans-serif; background: #0b0e14; color: #e5e7eb; line-height: 1.6; }
+.hero { min-height: 75vh; display: flex; flex-direction: column; justify-content: center;
+  padding: 4rem clamp(1.5rem, 8vw, 6rem); color: #fff;
+  background: {% if hero %}linear-gradient(rgba(5,8,15,.72), rgba(5,8,15,.72)), url("{{ hero }}") center/cover{% else %}radial-gradient(circle at 20% 20%, var(--brand), #0b0e14 70%){% endif %}; }
+.hero h1 { font-size: clamp(2.6rem, 9vw, 5rem); line-height: 1.05; text-transform: uppercase; letter-spacing: -.02em; }
+.hero p { margin-top: 1rem; font-size: clamp(1.1rem, 2.5vw, 1.5rem); max-width: 34rem; color: #d1d5db; }
+.cta { margin-top: 2.5rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+.cta a { padding: 1rem 2rem; text-decoration: none; font-weight: 800; text-transform: uppercase; font-size: .9rem; letter-spacing: .06em; }
+.cta a.primary { background: var(--brand); color: #fff; }
+.cta a.ghost { color: #fff; border: 2px solid #fff; }
+section { padding: 4rem clamp(1.5rem, 8vw, 6rem); }
+section.tint { background: color-mix(in srgb, var(--brand) 14%, #0b0e14); }
+h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); text-transform: uppercase; margin-bottom: 1.5rem; }
+h2 span { color: var(--brand); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.5rem; }
+.card { background: #131826; padding: 1.75rem; border-top: 4px solid var(--brand); }
+.card h3 { font-size: 1.2rem; margin-bottom: .5rem; }
+table { border-collapse: collapse; width: 100%; max-width: 30rem; font-size: 1.05rem; }
+td { padding: .55rem .6rem; border-bottom: 1px solid #1f2937; }
+td:first-child { font-weight: 800; color: var(--brand); text-transform: uppercase; font-size: .85rem; letter-spacing: .05em; }
+blockquote { background: #131826; padding: 1.5rem; margin-bottom: 1.25rem; font-size: 1.1rem; }
+blockquote footer { color: #9ca3af; font-size: .9rem; margin-top: .5rem; }
+.stars { color: var(--brand); letter-spacing: .15em; margin-bottom: .5rem; }
+iframe { width: 100%; height: 22rem; border: 0; filter: grayscale(.2); }
+.site-footer { text-align: center; padding: 2.5rem 1.5rem; color: #6b7280; font-size: .9rem; }
+.site-footer a { color: #9ca3af; }
+#pp-banner { position: fixed; bottom: 0; left: 0; right: 0; background: var(--brand); color: #fff;
+  padding: .8rem 1rem; display: flex; gap: 1rem; justify-content: center; align-items: center; font-size: .9rem; font-weight: 600; }
+#pp-banner a { color: #fff; }
+#pp-banner button { background: rgba(0,0,0,.25); border: 0; color: #fff; cursor: pointer; padding: .2rem .6rem; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <h1>{{ copy.headline }}</h1>
+  <p>{{ copy.tagline }}</p>
+  <div class="cta">
+    {% if biz.phone %}<a class="primary" href="tel:{{ biz.phone }}">Call {{ biz.phone }}</a>
+    {% endif %}<a class="ghost" href="{{ directions_url }}">Directions</a>
+  </div>
+</header>
+<main>
+{% if services %}<section id="services" class="tint">
+  <h2>What we <span>do</span></h2>
+  <div class="grid">
+{% for s in services %}    <div class="card"><h3>{{ s.name }}</h3><p>{{ s.blurb }}</p></div>
+{% endfor %}  </div>
+</section>
+{% endif %}{% if hours_rows %}<section id="hours">
+  <h2>Open <span>hours</span></h2>
+  <table>
+{% for day, times in hours_rows %}    <tr><td>{{ day }}</td><td>{{ times }}</td></tr>
+{% endfor %}  </table>
+</section>
+{% endif %}{% if biz.testimonials %}<section id="testimonials" class="tint">
+  <h2>Word on the <span>street</span></h2>
+{% for t in biz.testimonials %}  <blockquote>
+    {% if t.rating %}<div class="stars">{% for _ in range(t.rating) %}&#9733;{% endfor %}</div>
+    {% endif %}<p>&ldquo;{{ t.quote }}&rdquo;</p>
+    <footer>&mdash; {{ t.author }}</footer>
+  </blockquote>
+{% endfor %}</section>
+{% endif %}<section id="map">
+  <h2>Find <span>us</span></h2>
+  {% if biz.address %}<p>{{ biz.address }}</p>
+  {% endif %}<iframe src="{{ map_src }}" title="Map to {{ biz.name }}" loading="lazy"></iframe>
+</section>
+</main>
+<footer class="site-footer">
+  <p>{{ biz.name }}{% if biz.phone %} &middot; {{ biz.phone }}{% endif %}{% if biz.website %} &middot; <a href="{{ biz.website }}">{{ biz.website }}</a>{% endif %}</p>
+  {% if biz.rating %}<p>Rated {{ biz.rating }}&#9733;{% if biz.review_count %} from {{ biz.review_count }} reviews{% endif %} on Google</p>
+  {% endif %}</footer>
+{% if banner %}<div id="pp-banner">
+  <span>{{ banner }}</span>
+  <button onclick="ppDismiss()" aria-label="Dismiss">&times;</button>
+</div>
+<script>
+function ppDismiss(){document.getElementById('pp-banner').remove();localStorage.setItem('pitchpage-banner','dismissed');}
+if(localStorage.getItem('pitchpage-banner')==='dismissed'){document.getElementById('pp-banner').remove();}
+</script>
+{% endif %}</body>
+</html>
