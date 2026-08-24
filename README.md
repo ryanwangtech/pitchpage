@@ -38,10 +38,8 @@ Built demo/out-bold/index.html
 <title>Sunrise Cafe — Fresh, local, and made with care. Come hungry.</title>
 
 total 16
-drwxr-xr-x@ 4 ryanwang  staff   128 Aug 23 15:36 .
-drwxr-xr-x@ 8 ryanwang  staff   256 Aug 23 15:36 ..
-drwxr-xr-x@ 3 ryanwang  staff    96 Aug 23 15:36 assets
--rw-r--r--@ 1 ryanwang  staff  5675 Aug 23 15:36 index.html
+drwxr-xr-x@ 3     96 Aug 23 15:36 assets
+-rw-r--r--@ 1   5675 Aug 23 22:18 index.html
 
 Preview it: uv run pitchpage serve demo/out-clean
 ```

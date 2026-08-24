@@ -12,6 +12,6 @@ echo
 grep -o '<title>.*</title>' demo/out-clean/index.html
 grep -o '<title>.*</title>' demo/out-bold/index.html
 echo
-ls -la demo/out-clean
+ls -lgo demo/out-clean
 echo
 echo "Preview it: uv run pitchpage serve demo/out-clean"

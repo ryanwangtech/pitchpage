@@ -25,4 +25,4 @@ for theme in clean bold; do
   fi
 done
 
-ls -la assets
+ls -lgo assets
