@@ -4,6 +4,12 @@ One command turns a Google Maps business into a polished one-page demo website â
 
 **No scraping.** Scraping Google Maps violates Google's Terms of Service. pitchpage only uses the official [Places API (New)](https://developers.google.com/maps/documentation/places/web-service/place-details) with your own API key, or data you type in yourself.
 
+The same fictional cafe, built once per theme (regenerate with `./demo/screenshots.sh`):
+
+| `clean` theme | `bold` theme |
+| --- | --- |
+| ![Sunrise Cafe demo site in the clean theme: light layout with hero photo, call and directions buttons, service cards, hours table, and the outreach banner](assets/theme-clean.png) | ![Sunrise Cafe demo site in the bold theme: dark layout with oversized uppercase headline, outlined buttons, dark service cards, and the outreach banner](assets/theme-bold.png) |
+
 ## Quickstart
 
 ```sh
